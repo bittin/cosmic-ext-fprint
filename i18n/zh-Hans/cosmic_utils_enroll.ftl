@@ -64,3 +64,4 @@ enroll-duplicate = 此手指已录入。
 enroll-cancelled = 录入已取消。
 repository = 代码仓库
 support = 支持
+menu-settings = 设置…
